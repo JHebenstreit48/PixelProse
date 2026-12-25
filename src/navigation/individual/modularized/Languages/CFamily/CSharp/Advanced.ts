@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import ModernFeatures from '@/navigation/individual/modularized/Languages/CFamily/CSharp/Advanced/modernFeatures';
+import GameOrientedConcepts from '@/navigation/individual/modularized/Languages/CFamily/CSharp/Advanced/gameOrientedConcepts';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Modern Features",
-      subpages: [
-        {
-          name: "LINQ",
-          path: "/languages/c-family/c-sharp/advanced/linq"
-        },
-        {
-          name: "Asynchronous Programming",
-          path: "/languages/c-family/c-sharp/advanced/async"
-        }
-      ]
-    },
-    {
-      name: "Game-Oriented Concepts",
-      subpages: [
-        {
-          name: "Game Development Best Practices",
-          path: "/languages/c-family/c-sharp/advanced/gamedev-practices"
-        },
-        {
-          name: "Garbage Collection in Games",
-          path: "/languages/c-family/c-sharp/advanced/garbage-collection"
-        }
-      ]
-    }
-  ]
+    ModernFeatures,
+    GameOrientedConcepts,
+  ],
 };
 
 export default Advanced;

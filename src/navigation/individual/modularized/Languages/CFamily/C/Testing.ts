@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Frameworks from '@/navigation/individual/modularized/Languages/CFamily/C/Testing/frameworks';
+import Practices from '@/navigation/individual/modularized/Languages/CFamily/C/Testing/practices';
+
 const Testing: Subpage = {
-  name: "Testing",
+  name: 'Testing',
   subpages: [
-    {
-      name: "Frameworks & Tools",
-      subpages: [
-        {
-          name: "Testing Frameworks",
-          path: "/languages/c-family/c/testing/frameworks/frameworks"
-        },
-        {
-          name: "Mocking Tools & Techniques",
-          path: "/languages/c-family/c/testing/frameworks/mocking-tools"
-        }
-      ]
-    },
-    {
-      name: "Test Practices",
-      subpages: [
-        {
-          name: "Unit Testing in C",
-          path: "/languages/c-family/c/testing/practices/unit-testing"
-        },
-        {
-          name: "Integration Testing for Real-Time Systems",
-          path: "/languages/c-family/c/testing/practices/integration-testing"
-        }
-      ]
-    }
-  ]
+    Frameworks,
+    Practices,
+  ],
 };
 
 export default Testing;

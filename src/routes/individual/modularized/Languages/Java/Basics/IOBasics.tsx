@@ -6,11 +6,11 @@ const FilesAndPaths = lazy(() => import('@/pages/mainTabs/Languages/Java/Basics/
 
 const IOBasics: RouteObject[] = [
   {
-    path: '/java/basics/io-basics/io-vs-nio',
+    path: '/languages/java/basics/io/io-vs-nio',
     element: <IOVsNIO />,
   },
   {
-    path: '/java/basics/io-basics/files-and-paths',
+    path: '/languages/java/basics/io/files-and-paths',
     element: <FilesAndPaths />,
   },
 ];

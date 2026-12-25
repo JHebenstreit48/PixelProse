@@ -1,74 +1,20 @@
 import type { Subpage } from '@/types/navigation';
 
+import GenericsAndProtocols from '@/navigation/individual/modularized/Languages/Swift/Advanced/genericsAndProtocols';
+import Concurrency from '@/navigation/individual/modularized/Languages/Swift/Advanced/concurrency';
+import Performance from '@/navigation/individual/modularized/Languages/Swift/Advanced/performance';
+import InteropAndUnsafe from '@/navigation/individual/modularized/Languages/Swift/Advanced/interopAndUnsafe';
+import SIMDAndMath from '@/navigation/individual/modularized/Languages/Swift/Advanced/simdAndMath';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Generics & Protocols",
-      subpages: [
-        {
-          name: "Generics",
-          path: "/swift/advanced/generics-and-protocols/generics"
-        },
-        {
-          name: "Protocols & Extensions",
-          path: "/swift/advanced/generics-and-protocols/protocols-and-extensions"
-        }
-      ]
-    },
-    {
-      name: "Concurrency",
-      subpages: [
-        {
-          name: "Task Groups & Cancel",
-          path: "/swift/advanced/concurrency/task-groups-and-cancel"
-        },
-        {
-          name: "Async Sequences",
-          path: "/swift/advanced/concurrency/async-sequences"
-        }
-      ]
-    },
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "ARC Optimization",
-          path: "/swift/advanced/performance/arc-optimization"
-        },
-        {
-          name: "Copy-on-Write",
-          path: "/swift/advanced/performance/copy-on-write"
-        }
-      ]
-    },
-    {
-      name: "Interop & Unsafe",
-      subpages: [
-        {
-          name: "C/ObjC Interop",
-          path: "/swift/advanced/interop-and-unsafe/c-and-objc-interop"
-        },
-        {
-          name: "Unsafe Pointers",
-          path: "/swift/advanced/interop-and-unsafe/unsafe-pointers"
-        }
-      ]
-    },
-    {
-      name: "SIMD & Math",
-      subpages: [
-        {
-          name: "SIMD Basics",
-          path: "/swift/advanced/simd-and-math/simd-basics"
-        },
-        {
-          name: "Numeric Performance",
-          path: "/swift/advanced/simd-and-math/numeric-performance"
-        }
-      ]
-    }
-  ]
+    GenericsAndProtocols,
+    Concurrency,
+    Performance,
+    InteropAndUnsafe,
+    SIMDAndMath,
+  ],
 };
 
 export default Advanced;

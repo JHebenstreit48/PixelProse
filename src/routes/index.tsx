@@ -9,8 +9,8 @@ import languages from "@/routes/sections/languages";
 import engines from "@/routes/sections/engines";
 import design from "@/routes/sections/design";
 import graphics from "@/routes/sections/graphics";
-// import mobile from "@/routes/sections/mobile";
-// import toolsAndTesting from "@/routes/sections/toolsAndTesting";
+import mobile from "@/routes/sections/mobile";
+import toolsAndTesting from "@/routes/sections/toolsAndTesting";
 
 export const router = createBrowserRouter([
   {
@@ -28,8 +28,8 @@ export const router = createBrowserRouter([
       ...engines,
       ...design,
       ...graphics,
-      // ...mobile,
-      // ...toolsAndTesting,
+      ...mobile,
+      ...toolsAndTesting,
     ],
   },
 ]);

@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import ScreenSpace from '@/navigation/individual/modularized/Graphics/PostProcessing/Advanced/screenSpace';
+import Filmic from '@/navigation/individual/modularized/Graphics/PostProcessing/Advanced/filmic';
+import Performance from '@/navigation/individual/modularized/Graphics/PostProcessing/Advanced/performance';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Screen Space",
-      subpages: [
-        {
-          name: "SSAO",
-          path: "/post-processing/advanced/screen-space/ssao"
-        },
-        {
-          name: "SSR",
-          path: "/post-processing/advanced/screen-space/ssr"
-        }
-      ]
-    },
-    {
-      name: "Filmic",
-      subpages: [
-        {
-          name: "Tone Mapping",
-          path: "/post-processing/advanced/filmic/tone-mapping"
-        },
-        {
-          name: "HDR Grading",
-          path: "/post-processing/advanced/filmic/hdr-grading"
-        }
-      ]
-    },
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "Optimization",
-          path: "/post-processing/advanced/performance/optimization"
-        },
-        {
-          name: "Quality Settings",
-          path: "/post-processing/advanced/performance/quality-settings"
-        }
-      ]
-    }
-  ]
+    ScreenSpace,
+    Filmic,
+    Performance,
+  ],
 };
 
 export default Advanced;

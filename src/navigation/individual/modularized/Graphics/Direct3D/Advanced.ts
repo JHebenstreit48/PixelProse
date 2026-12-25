@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import ComputeAndTessellation from '@/navigation/individual/modularized/Graphics/Direct3D/Advanced/computeAndTessellation';
+import DXR from '@/navigation/individual/modularized/Graphics/Direct3D/Advanced/dxr';
+import Performance from '@/navigation/individual/modularized/Graphics/Direct3D/Advanced/performance';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Compute & Tessellation",
-      subpages: [
-        {
-          name: "Compute Shaders",
-          path: "/direct3d/advanced/compute-and-tessellation/compute-shaders"
-        },
-        {
-          name: "Tessellation",
-          path: "/direct3d/advanced/compute-and-tessellation/tessellation"
-        }
-      ]
-    },
-    {
-      name: "DXR",
-      subpages: [
-        {
-          name: "DXR Intro",
-          path: "/direct3d/advanced/dxr/dxr-intro"
-        },
-        {
-          name: "Pipeline & Perf",
-          path: "/direct3d/advanced/dxr/pipeline-and-performance"
-        }
-      ]
-    },
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "Descriptor Heaps",
-          path: "/direct3d/advanced/performance/descriptor-heaps"
-        },
-        {
-          name: "PIX Profiling",
-          path: "/direct3d/advanced/performance/pix-profiling"
-        }
-      ]
-    }
-  ]
+    ComputeAndTessellation,
+    DXR,
+    Performance,
+  ],
 };
 
 export default Advanced;

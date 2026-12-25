@@ -1,43 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Libraries from '@/navigation/individual/modularized/Languages/Lua/Tools/libraries';
+import DevTools from '@/navigation/individual/modularized/Languages/Lua/Tools/devTools';
+
 const Tools: Subpage = {
-  name: "Tools",
+  name: 'Tools',
   subpages: [
-    {
-      name: "Libraries",
-      subpages: [
-        {
-          name: "Standard Library",
-          path: "/lua/tools/libraries/standard-library"
-        },
-        {
-          name: "Popular Libraries",
-          path: "/lua/tools/libraries/popular-libraries"
-        }
-      ]
-    },
-    {
-      name: "Dev Tools",
-      subpages: [
-        {
-          name: "Debugging Tools",
-          path: "/lua/tools/dev-tools/debugging-tools"
-        },
-        {
-          name: "Profiler",
-          path: "/lua/tools/dev-tools/profiler"
-        },
-        {
-          name: "LuaJIT",
-          path: "/lua/tools/dev-tools/luajit"
-        },
-        {
-          name: "ZeroBrane Studio",
-          path: "/lua/tools/dev-tools/zerobrane-studio"
-        }
-      ]
-    }
-  ]
+    Libraries,
+    DevTools,
+  ],
 };
 
 export default Tools;

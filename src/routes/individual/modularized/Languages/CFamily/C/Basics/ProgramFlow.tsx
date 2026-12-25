@@ -6,7 +6,7 @@ const Functions = lazy(() => import('@/pages/mainTabs/Languages/CFamily/C/Basics
 
 const ProgramFlow: RouteObject[] = [
   {
-    path: '/languages/c-family/c/basics/program-flow/control',
+    path: '/languages/c-family/c/basics/program-flow/control-flow',
     element: <ControlFlow />,
   },
   {

@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import Frameworks from '@/navigation/individual/modularized/Languages/CFamily/CPlusPlus/Testing/frameworks';
+import Integration from '@/navigation/individual/modularized/Languages/CFamily/CPlusPlus/Testing/integration';
+
 const Testing: Subpage = {
-  name: "Testing",
+  name: 'Testing',
   subpages: [
-    {
-      name: "Frameworks & Tools",
-      subpages: [
-        {
-          name: "Testing Frameworks",
-          path: "languages/c-family/c-plus-plus/testing/frameworks/frameworks"
-        },
-        {
-          name: "Mocking Tools",
-          path: "languages/c-family/c-plus-plus/testing/frameworks/mocking"
-        }
-      ]
-    },
-    {
-      name: "Engine Integration",
-      subpages: [
-        {
-          name: "Integration Testing with Game Engines",
-          path: "languages/c-family/c-plus-plus/testing/integration/engines"
-        },
-        {
-          name: "Unit Testing in Game Engines",
-          path: "languages/c-family/c-plus-plus/testing/integration/unit-testing"
-        }
-      ]
-    }
-  ]
+    Frameworks,
+    Integration,
+  ],
 };
 
 export default Testing;

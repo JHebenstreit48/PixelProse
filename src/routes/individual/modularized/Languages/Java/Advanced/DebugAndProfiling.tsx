@@ -6,11 +6,11 @@ const FlamegraphsAndSampling = lazy(() => import('@/pages/mainTabs/Languages/Jav
 
 const DebugAndProfiling: RouteObject[] = [
   {
-    path: '/java/advanced/debug-and-profiling/jfr-and-async-profiler',
+    path: '/languages/java/advanced/debug-and-profiling/jfr-and-async-profiler',
     element: <JFRAndAsyncProfiler />,
   },
   {
-    path: '/java/advanced/debug-and-profiling/flamegraphs-and-sampling',
+    path: '/languages/java/advanced/debug-and-profiling/flamegraphs-and-sampling',
     element: <FlamegraphsAndSampling />,
   },
 ];

@@ -6,11 +6,11 @@ const ChannelsAndSelectors = lazy(() => import('@/pages/mainTabs/Languages/Java/
 
 const NIOAndBinary: RouteObject[] = [
   {
-    path: '/java/advanced/nio-and-binary/bytebuffer-and-mapped-files',
+    path: '/languages/java/advanced/nio-and-binary/bytebuffer-and-mapped-files',
     element: <ByteBufferAndMappedFiles />,
   },
   {
-    path: '/java/advanced/nio-and-binary/channels-and-selectors',
+    path: '/languages/java/advanced/nio-and-binary/channels-and-selectors',
     element: <ChannelsAndSelectors />,
   },
 ];

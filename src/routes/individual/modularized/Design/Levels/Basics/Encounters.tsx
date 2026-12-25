@@ -6,11 +6,11 @@ const CheckpointsAndSaves = lazy(() => import('@/pages/mainTabs/Design/Levels/Ba
 
 const Encounters: RouteObject[] = [
   {
-    path: '/gamedesign/levels/basics/encounters/enemies-and-traps',
+    path: '/design/levels/basics/encounters/enemies-and-traps',
     element: <EnemiesAndTraps />,
   },
   {
-    path: '/gamedesign/levels/basics/encounters/checkpoints-and-saves',
+    path: '/design/levels/basics/encounters/checkpoints-and-saves',
     element: <CheckpointsAndSaves />,
   },
 ];

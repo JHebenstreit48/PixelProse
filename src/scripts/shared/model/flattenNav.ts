@@ -5,6 +5,9 @@ export type NavLeaf = {
   crumbs: string[];     // ["Front End","Angular","Basics","Fundamentals","Introduction"]
 };
 
+/** The site opens "a/b" and "/a/b" the same way, so always use one form */
+const withSlash = (url: string) => `/${url.replace(/^\/+/, '')}`;
+
 export function flattenNav(pages: Subpage[]): NavLeaf[] {
   const out: NavLeaf[] = [];
 
@@ -13,7 +16,7 @@ export function flattenNav(pages: Subpage[]): NavLeaf[] {
       const next = [...parent, n.name];
 
       if (n.path) {
-        out.push({ "urlPath": n.path, "crumbs": next });
+        out.push({ "urlPath": withSlash(n.path), "crumbs": next });
         continue;
       }
 

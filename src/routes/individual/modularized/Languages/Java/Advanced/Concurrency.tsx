@@ -6,11 +6,11 @@ const ParallelStreamsAndForkJoin = lazy(() => import('@/pages/mainTabs/Languages
 
 const Concurrency: RouteObject[] = [
   {
-    path: '/java/advanced/concurrency/locks-and-synchronizers',
+    path: '/languages/java/advanced/concurrency/locks-and-synchronizers',
     element: <LocksAndSynchronizers />,
   },
   {
-    path: '/java/advanced/concurrency/parallel-streams-and-forkjoin',
+    path: '/languages/java/advanced/concurrency/parallel-streams-and-forkjoin',
     element: <ParallelStreamsAndForkJoin />,
   },
 ];

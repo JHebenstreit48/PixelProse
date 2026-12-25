@@ -6,11 +6,11 @@ const FlowAndPacing = lazy(() => import('@/pages/mainTabs/Design/Levels/Basics/P
 
 const Principles: RouteObject[] = [
   {
-    path: '/gamedesign/levels/basics/principles/readability-and-guidance',
+    path: '/design/levels/basics/principles/readability-and-guidance',
     element: <ReadabilityAndGuidance />,
   },
   {
-    path: '/gamedesign/levels/basics/principles/flow-and-pacing',
+    path: '/design/levels/basics/principles/flow-and-pacing',
     element: <FlowAndPacing />,
   },
 ];

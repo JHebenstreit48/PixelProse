@@ -6,11 +6,11 @@ const InterfacesAndGenerics = lazy(() => import('@/pages/mainTabs/Languages/Java
 
 const OOP: RouteObject[] = [
   {
-    path: '/java/basics/oop/classes-and-objects',
+    path: '/languages/java/basics/oop/classes-and-objects',
     element: <ClassesAndObjects />,
   },
   {
-    path: '/java/basics/oop/interfaces-and-generics',
+    path: '/languages/java/basics/oop/interfaces-and-generics',
     element: <InterfacesAndGenerics />,
   },
 ];

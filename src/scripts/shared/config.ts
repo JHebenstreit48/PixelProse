@@ -1,38 +1,41 @@
 export const config = {
-  // Where to import the navigation root from (Subpage[])
-  navEntryModule: '@/navigation/combined/Core/Pages',
+  // Where the page files live
+  pagesRoot: 'src/pages/mainTabs',
 
-  // Output roots
-  pagesRoot: 'src/Pages/MainTabs',
-  routesSectionsRoot: 'src/routes/Sections',
+  // Folder names that are not the same in every project
+  folders: {
+    navTopics: 'individual/topics', // inside src/navigation
+    topicRoutes: 'individual/topics', // inside src/routes
+    tabRoutes: 'sections', // inside src/routes
+  },
 
+  // List of finished notes, published by the back end repo
+  notesList: 'https://raw.githubusercontent.com/JHebenstreit48/PixelProse-API/main/sitemap.json',
+
+  // Main tab name in the menu -> folder name on disk
+  // prettier-ignore
   sectionNameMap: {
-    Languages: 'Languages',
-    Engines: 'Engines',
-    Design: 'Design',
-    Graphics: 'Graphics',
-    Pipeline: 'Pipeline',
-    Mobile: 'Mobile',
+    'Languages': 'Languages',
+    'Engines': 'Engines',
+    'Design': 'Design',
+    'Graphics': 'Graphics',
+    'Mobile': 'Mobile',
+    'Tools & Testing': 'ToolsAndTesting',
   } as Record<string, string>,
 
-  // Optional: override topic folder names (2nd crumb)
-  topicNameMap: {
-    // Example if you ever need one:
-    // 'C Family': 'CFamily',
-  } as Record<string, string>,
-
-  // Optional: deeper nesting between topic and the rest of the crumbs.
-  // For PixelProse we’ll use a *dynamic* prefix (see derive), but keeping
-  // this allows static prefixes if you ever need them.
-  topicFsPrefixMap: {
-    // e.g. 'Some Topic': ['ExtraLayer']
-  } as Record<string, string[]>,
-
-  // Optional: normalize group folder names (crumbs after topic)
+  // Topic or group name in the menu -> folder name on disk
+  // (only needed when the two do not match)
   groupFolderNameMap: {
-    "Game Frameworks & Engines": "FrameworksAndEngines",
+    'C++': 'CPlusPlus',
+    'C#': 'CSharp',
+    'I/O': 'IOBasics',
   } as Record<string, string>,
 
+  // Extra folders to add after a topic. Nothing is needed here now.
+  topicFsPrefixMap: {} as Record<string, string[]>,
+
+  // Generic page names get their group added to the page title,
+  // for example "Fundamentals - Introduction"
   genericLeafNames: new Set([
     'Introduction',
     'Overview',
@@ -42,5 +45,6 @@ export const config = {
     'Setup',
   ]),
 
+  // Safety limit (change it for one run with --limit)
   defaultLimit: 10_000,
 };

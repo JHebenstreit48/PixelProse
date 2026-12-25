@@ -6,11 +6,11 @@ const ObjectPoolsAndStructs = lazy(() => import('@/pages/mainTabs/Languages/Java
 
 const Performance: RouteObject[] = [
   {
-    path: '/java/advanced/performance/jit-and-escape-analysis',
+    path: '/languages/java/advanced/performance/jit-and-escape-analysis',
     element: <JITAndEscapeAnalysis />,
   },
   {
-    path: '/java/advanced/performance/object-pools-and-structs',
+    path: '/languages/java/advanced/performance/object-pools-and-value-classes',
     element: <ObjectPoolsAndStructs />,
   },
 ];
