@@ -1,35 +1,14 @@
 import type { Subpage } from '@/types/navigation';
 
+import LibrariesAndFrameworks from '@/navigation/individual/modularized/Languages/CFamily/CPlusPlus/Tools/librariesAndFrameworks';
+import DevelopmentTools from '@/navigation/individual/modularized/Languages/CFamily/CPlusPlus/Tools/developmentTools';
+
 const Tools: Subpage = {
-  name: "Tools",
+  name: 'Tools',
   subpages: [
-    {
-      name: "Libraries & Frameworks",
-      subpages: [
-        {
-          name: "Boost Library",
-          path: "languages/c-family/c-plus-plus/tools/libs/boost"
-        },
-        {
-          name: "Qt Framework",
-          path: "languages/c-family/c-plus-plus/tools/libs/qt"
-        }
-      ]
-    },
-    {
-      name: "Development Tools",
-      subpages: [
-        {
-          name: "Debugging Tools",
-          path: "languages/c-family/c-plus-plus/tools/dev/debugging"
-        },
-        {
-          name: "Performance Profiling Tools",
-          path: "languages/c-family/c-plus-plus/tools/dev/performance-profiling"
-        }
-      ]
-    }
-  ]
+    LibrariesAndFrameworks,
+    DevelopmentTools,
+  ],
 };
 
 export default Tools;

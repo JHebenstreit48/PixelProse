@@ -1,7 +1,11 @@
 import { RouteObject } from "react-router-dom";
 
-const rust: RouteObject[] = [
+import Basics from '@/routes/individual/modularized/Languages/Rust/Basics';
+import Advanced from '@/routes/individual/modularized/Languages/Rust/Advanced';
 
+const rust: RouteObject[] = [
+  ...Basics,
+  ...Advanced,
 ];
 
 export default rust;

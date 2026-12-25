@@ -6,11 +6,11 @@ const OptionalAndNull = lazy(() => import('@/pages/mainTabs/Languages/Java/Basic
 
 const Collections: RouteObject[] = [
   {
-    path: '/java/basics/collections/collections-and-streams',
+    path: '/languages/java/basics/collections/collections-and-streams',
     element: <CollectionsAndStreams />,
   },
   {
-    path: '/java/basics/collections/optional-and-null',
+    path: '/languages/java/basics/collections/optional-and-null',
     element: <OptionalAndNull />,
   },
 ];

@@ -6,11 +6,11 @@ const GCTuningForGames = lazy(() => import('@/pages/mainTabs/Languages/Java/Adva
 
 const MemoryAndGC: RouteObject[] = [
   {
-    path: '/java/advanced/memory-and-gc/jvm-memory-model',
+    path: '/languages/java/advanced/memory-and-gc/jvm-memory-model',
     element: <JVMMemoryModel />,
   },
   {
-    path: '/java/advanced/memory-and-gc/gc-tuning-for-games',
+    path: '/languages/java/advanced/memory-and-gc/gc-tuning-for-games',
     element: <GCTuningForGames />,
   },
 ];

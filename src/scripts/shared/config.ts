@@ -20,7 +20,7 @@ export const config = {
     'Design': 'Design',
     'Graphics': 'Graphics',
     'Mobile': 'Mobile',
-    'Tools & Testing': 'toolsAndTesting',
+    'Tools & Testing': 'ToolsAndTesting',
   } as Record<string, string>,
 
   // Topic or group name in the menu -> folder name on disk

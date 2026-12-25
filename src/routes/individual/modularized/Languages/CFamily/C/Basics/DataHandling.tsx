@@ -10,7 +10,7 @@ const DataHandling: RouteObject[] = [
     element: <DataTypes />,
   },
   {
-    path: '/languages/c-family/c/basics/data-handling/variables-and-constants',
+    path: '/languages/c-family/c/basics/data-handling/variables',
     element: <VariablesAndConstants />,
   }
 ];

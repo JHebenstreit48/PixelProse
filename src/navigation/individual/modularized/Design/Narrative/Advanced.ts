@@ -1,56 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import BranchingAndState from '@/navigation/individual/modularized/Design/Narrative/Advanced/branchingAndState';
+import SystemsAndTools from '@/navigation/individual/modularized/Design/Narrative/Advanced/systemsAndTools';
+import Production from '@/navigation/individual/modularized/Design/Narrative/Advanced/production';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Branching & State",
-      subpages: [
-        {
-          name: "Choices & Consequences",
-          path: "/design/narrative/advanced/branching-and-state/choices-and-consequences"
-        },
-        {
-          name: "State Tracking",
-          path: "/design/narrative/advanced/branching-and-state/state-tracking"
-        }
-      ]
-    },
-    {
-      name: "Systems & Tools",
-      subpages: [
-        {
-          name: "Quest Graphs",
-          path: "/design/narrative/advanced/systems-and-tools/quest-graphs"
-        },
-        {
-          name: "Scripting Formats",
-          path: "/design/narrative/advanced/systems-and-tools/scripting-formats"
-        },
-        {
-          name: "Twine",
-          path: "/design/narrative/advanced/systems-and-tools/twine"
-        },
-        {
-          name: "Ink & Yarn",
-          path: "/design/narrative/advanced/systems-and-tools/ink-and-yarn"
-        }
-      ]
-    },
-    {
-      name: "Production",
-      subpages: [
-        {
-          name: "Localization",
-          path: "/design/narrative/advanced/production/localization"
-        },
-        {
-          name: "VO & Timing",
-          path: "/design/narrative/advanced/production/vo-and-timing"
-        }
-      ]
-    }
-  ]
+    BranchingAndState,
+    SystemsAndTools,
+    Production,
+  ],
 };
 
 export default Advanced;

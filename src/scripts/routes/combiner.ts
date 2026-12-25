@@ -25,7 +25,8 @@ const withCommas = (text: string) => text.replace(/^(\s*\.\.\.\w+)[ \t]*$/gm, '$
 export function switchOn(text: string, name: string): string {
   const importLine = new RegExp(`^(\\s*)//\\s*(import\\s+${name}\\s+from)`, 'm');
   const spreadLine = new RegExp(`^([ \\t]*)//([ \\t]*)\\.\\.\\.${name}\\b`, 'm');
-  return withCommas(text.replace(importLine, '$1$2').replace(spreadLine, '    ...' + name));
+  const spread = (_: string, pad: string) => `${pad || '    '}...${name}`;
+  return withCommas(text.replace(importLine, '$1$2').replace(spreadLine, spread));
 }
 
 /** Start a new file that combines other route files */

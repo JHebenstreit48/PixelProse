@@ -3,7 +3,7 @@ import path from 'node:path';
 import { readText } from '@/scripts/shared/utils/fs';
 import { readRouteFile } from '@/scripts/shared/index/routeFile';
 import { allRouteFiles, connectedFiles, routesRoot } from '@/scripts/shared/index/routeIndex';
-import { loose } from '@/scripts/pages/pageFolders';
+import { findExisting, loose } from '@/scripts/pages/pageFolders';
 import { baseName, switchedOffName, switchedOffPaths } from '@/scripts/routes/combiner';
 import * as folders from '@/scripts/routes/routeFolders';
 
@@ -43,7 +43,9 @@ export function makeParentFinder() {
       .find((f) => [path.join(modularized, folder), folders.inTopicRoutes(folder)].some((s) => sameFolder(f, s)));
 
   const newFile = (folder: string, child: string) => {
-    const isLevel = /^(basics|intermediate|advanced)$/i.test(baseName(child));
+    // "Testing" next to "Basics" is part of a topic, even if it has its own "Basics" inside
+    const isPart = findExisting(path.dirname(path.join(modularized, folder)), ['Basics']);
+    const isLevel = !isPart && /^(basics|intermediate|advanced)$/i.test(baseName(child));
     const isTopic = isLevel || isInside(child, topicRoutes) || tabs.includes(path.dirname(folder));
     if (!isTopic) return path.join(modularized, `${folder}.ts`);
 
@@ -52,11 +54,11 @@ export function makeParentFinder() {
   };
 
   return (file: string): string | null => {
-    // Tab files are imported by index.tsx, which is only changed by hand
-    if (isInside(file, tabRoutes)) return null;
-
     const off = files.find((f) => switchedOffName(readText(f), file));
     if (off) return off;
+
+    // A tab that is not in index.tsx at all has to be added there first
+    if (isInside(file, tabRoutes)) return null;
 
     const folder = folders.folderOf(file);
     const key = folder.toLowerCase();

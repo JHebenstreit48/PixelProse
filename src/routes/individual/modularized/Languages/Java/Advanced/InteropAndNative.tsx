@@ -6,11 +6,11 @@ const ProjectPanama = lazy(() => import('@/pages/mainTabs/Languages/Java/Advance
 
 const InteropAndNative: RouteObject[] = [
   {
-    path: '/java/advanced/interop-and-native/jni-basics',
+    path: '/languages/java/advanced/interop-and-native/jni-basics',
     element: <JNIBasics />,
   },
   {
-    path: '/java/advanced/interop-and-native/project-panama-ffi',
+    path: '/languages/java/advanced/interop-and-native/project-panama-ffi',
     element: <ProjectPanama />,
   },
 ];

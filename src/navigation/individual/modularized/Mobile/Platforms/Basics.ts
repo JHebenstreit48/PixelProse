@@ -1,56 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import IOS from '@/navigation/individual/modularized/Mobile/Platforms/Basics/ios';
+import Android from '@/navigation/individual/modularized/Mobile/Platforms/Basics/android';
+import CoreStoreConcepts from '@/navigation/individual/modularized/Mobile/Platforms/Basics/coreStoreConcepts';
+
 const Basics: Subpage = {
   name: 'Basics',
   subpages: [
-    {
-      name: 'iOS Fundamentals',
-      subpages: [
-        {
-          name: 'Platform Overview',
-          path: '/mobile/platforms/basics/ios/overview'
-        },
-        {
-          name: 'Devices & OS Versions',
-          path: '/mobile/platforms/basics/ios/devices-os'
-        },
-        {
-          name: 'Build Targets & Architectures',
-          path: '/mobile/platforms/basics/ios/targets-architectures'
-        }
-      ]
-    },
-    {
-      name: 'Android Fundamentals',
-      subpages: [
-        {
-          name: 'Platform Overview',
-          path: '/mobile/platforms/basics/android/overview'
-        },
-        {
-          name: 'Device Fragmentation',
-          path: '/mobile/platforms/basics/android/fragmentation'
-        },
-        {
-          name: 'APK vs AAB',
-          path: '/mobile/platforms/basics/android/apk-vs-aab'
-        }
-      ]
-    },
-    {
-      name: 'Core Store Concepts',
-      subpages: [
-        {
-          name: 'Main Stores (App Store / Play)',
-          path: '/mobile/platforms/basics/stores/main-stores'
-        },
-        {
-          name: 'Basic Submission Flow',
-          path: '/mobile/platforms/basics/stores/submission-flow'
-        }
-      ]
-    }
-  ]
+    IOS,
+    Android,
+    CoreStoreConcepts,
+  ],
 };
 
 export default Basics;

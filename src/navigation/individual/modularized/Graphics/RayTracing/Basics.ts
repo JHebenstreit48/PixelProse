@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Fundamentals from '@/navigation/individual/modularized/Graphics/RayTracing/Basics/fundamentals';
+import CoreIdeas from '@/navigation/individual/modularized/Graphics/RayTracing/Basics/coreIdeas';
+import APIsOverview from '@/navigation/individual/modularized/Graphics/RayTracing/Basics/apisOverview';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/ray-tracing/basics/fundamentals/introduction"
-        },
-        {
-          name: "Raster vs Ray",
-          path: "/ray-tracing/basics/fundamentals/raster-vs-ray"
-        }
-      ]
-    },
-    {
-      name: "Core Ideas",
-      subpages: [
-        {
-          name: "Reflections & Refractions",
-          path: "/ray-tracing/basics/core-ideas/reflections-and-refractions"
-        },
-        {
-          name: "Shadows & Caustics",
-          path: "/ray-tracing/basics/core-ideas/shadows-and-caustics"
-        }
-      ]
-    },
-    {
-      name: "APIs Overview",
-      subpages: [
-        {
-          name: "DXR vs Vulkan RT",
-          path: "/ray-tracing/basics/apis-overview/dxr-vs-vulkan-rt"
-        },
-        {
-          name: "Hardware Accel",
-          path: "/ray-tracing/basics/apis-overview/hardware-accel"
-        }
-      ]
-    }
-  ]
+    Fundamentals,
+    CoreIdeas,
+    APIsOverview,
+  ],
 };
 
 export default Basics;

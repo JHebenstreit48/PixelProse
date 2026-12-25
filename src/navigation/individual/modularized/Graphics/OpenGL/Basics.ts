@@ -1,61 +1,18 @@
 import type { Subpage } from '@/types/navigation';
 
+import GettingStarted from '@/navigation/individual/modularized/Graphics/OpenGL/Basics/gettingStarted';
+import Fundamentals from '@/navigation/individual/modularized/Graphics/OpenGL/Basics/fundamentals';
+import BuffersAndObjects from '@/navigation/individual/modularized/Graphics/OpenGL/Basics/buffersAndObjects';
+import Techniques from '@/navigation/individual/modularized/Graphics/OpenGL/Basics/techniques';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Getting Started",
-      subpages: [
-        {
-          name: "Installation",
-          path: "/opengl/basics/getting-started/installation"
-        },
-        {
-          name: "Environment Setup",
-          path: "/opengl/basics/getting-started/environment-setup"
-        }
-      ]
-    },
-    {
-      name: "Fundamentals",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/opengl/basics/fundamentals/introduction"
-        },
-        {
-          name: "Core Pipeline",
-          path: "/opengl/basics/fundamentals/core-pipeline"
-        }
-      ]
-    },
-    {
-      name: "Buffers & Objects",
-      subpages: [
-        {
-          name: "VBO / VAO",
-          path: "/opengl/basics/buffers-and-objects/vbo-and-vao"
-        },
-        {
-          name: "FBO & Post-Process",
-          path: "/opengl/basics/buffers-and-objects/fbo-and-post-process"
-        }
-      ]
-    },
-    {
-      name: "Techniques",
-      subpages: [
-        {
-          name: "Lighting Models",
-          path: "/opengl/basics/techniques/lighting-models"
-        },
-        {
-          name: "Shadow Mapping",
-          path: "/opengl/basics/techniques/shadow-mapping"
-        }
-      ]
-    }
-  ]
+    GettingStarted,
+    Fundamentals,
+    BuffersAndObjects,
+    Techniques,
+  ],
 };
 
 export default Basics;

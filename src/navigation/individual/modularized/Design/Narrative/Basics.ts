@@ -1,52 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Foundations from '@/navigation/individual/modularized/Design/Narrative/Basics/foundations';
+import Structure from '@/navigation/individual/modularized/Design/Narrative/Basics/structure';
+import Dialogue from '@/navigation/individual/modularized/Design/Narrative/Basics/dialogue';
+
 const Basics: Subpage = {
-  name: "Basics",
+  name: 'Basics',
   subpages: [
-    {
-      name: "Foundations",
-      subpages: [
-        {
-          name: "Introduction",
-          path: "/design/narrative/basics/foundations/introduction"
-        },
-        {
-          name: "Character Basics",
-          path: "/design/narrative/basics/foundations/character-basics"
-        }
-      ]
-    },
-    {
-      name: "Structure",
-      subpages: [
-        {
-          name: "Linear vs Nonlinear",
-          path: "/design/narrative/basics/structure/linear-vs-nonlinear"
-        },
-        {
-          name: "Scene Beats",
-          path: "/design/narrative/basics/structure/scene-beats"
-        },
-        {
-          name: "Story Maps",
-          path: "/design/narrative/basics/structure/story-maps"
-        }
-      ]
-    },
-    {
-      name: "Dialogue",
-      subpages: [
-        {
-          name: "Branching Basics",
-          path: "/design/narrative/basics/dialogue/branching-basics"
-        },
-        {
-          name: "Tone & Pacing",
-          path: "/design/narrative/basics/dialogue/tone-and-pacing"
-        }
-      ]
-    }
-  ]
+    Foundations,
+    Structure,
+    Dialogue,
+  ],
 };
 
 export default Basics;

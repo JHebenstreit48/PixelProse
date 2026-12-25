@@ -6,11 +6,11 @@ const Grayboxing = lazy(() => import('@/pages/mainTabs/Design/Levels/Basics/Layo
 
 const LayoutAndBlocking: RouteObject[] = [
   {
-    path: '/gamedesign/levels/basics/layout-and-blocking/metrics-and-scale',
+    path: '/design/levels/basics/layout-and-blocking/metrics-and-scale',
     element: <MetricsAndScale />,
   },
   {
-    path: '/gamedesign/levels/basics/layout-and-blocking/grayboxing',
+    path: '/design/levels/basics/layout-and-blocking/grayboxing',
     element: <Grayboxing />,
   },
 ];

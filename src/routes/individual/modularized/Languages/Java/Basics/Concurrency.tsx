@@ -6,11 +6,11 @@ const FuturesAndCompletableFuture = lazy(() => import('@/pages/mainTabs/Language
 
 const Concurrency: RouteObject[] = [
   {
-    path: '/java/basics/concurrency-basics/threads-and-executors',
+    path: '/languages/java/basics/concurrency/threads-and-executors',
     element: <ThreadsAndExecutors />,
   },
   {
-    path: '/java/basics/concurrency-basics/futures-and-completablefuture',
+    path: '/languages/java/basics/concurrency/futures-and-completablefuture',
     element: <FuturesAndCompletableFuture />,
   },
 ];

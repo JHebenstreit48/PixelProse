@@ -1,52 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import Frameworks from '@/navigation/individual/modularized/Languages/CFamily/CSharp/Testing/frameworks';
+import Automation from '@/navigation/individual/modularized/Languages/CFamily/CSharp/Testing/automation';
+import BestPractices from '@/navigation/individual/modularized/Languages/CFamily/CSharp/Testing/bestPractices';
+
 const Testing: Subpage = {
-  name: "Testing",
+  name: 'Testing',
   subpages: [
-    {
-      name: "Frameworks",
-      subpages: [
-        {
-          name: "Unity Test Framework",
-          path: "/languages/c-family/c-sharp/testing/frameworks/unity-test-framework"
-        },
-        {
-          name: "xUnit",
-          path: "/languages/c-family/c-sharp/testing/frameworks/xunit"
-        },
-        {
-          name: "SpecFlow (BDD)",
-          path: "/languages/c-family/c-sharp/testing/frameworks/specflow"
-        }
-      ]
-    },
-    {
-      name: "Automation & Tools",
-      subpages: [
-        {
-          name: "AltUnity Tester",
-          path: "/languages/c-family/c-sharp/testing/automation/altunity"
-        },
-        {
-          name: "GameDriver",
-          path: "/languages/c-family/c-sharp/testing/automation/gamedriver"
-        }
-      ]
-    },
-    {
-      name: "Best Practices",
-      subpages: [
-        {
-          name: "Game Testing Best Practices",
-          path: "/languages/c-family/c-sharp/testing/bestpractices/gamedev"
-        },
-        {
-          name: "Performance Testing for Games",
-          path: "/languages/c-family/c-sharp/testing/bestpractices/performance"
-        }
-      ]
-    }
-  ]
+    Frameworks,
+    Automation,
+    BestPractices,
+  ],
 };
 
 export default Testing;

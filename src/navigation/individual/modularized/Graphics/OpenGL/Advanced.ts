@@ -1,48 +1,16 @@
 import type { Subpage } from '@/types/navigation';
 
+import ComputeAndTessellation from '@/navigation/individual/modularized/Graphics/OpenGL/Advanced/computeAndTessellation';
+import Debugging from '@/navigation/individual/modularized/Graphics/OpenGL/Advanced/debugging';
+import Performance from '@/navigation/individual/modularized/Graphics/OpenGL/Advanced/performance';
+
 const Advanced: Subpage = {
-  name: "Advanced",
+  name: 'Advanced',
   subpages: [
-    {
-      name: "Compute & Tessellation",
-      subpages: [
-        {
-          name: "Compute Shaders",
-          path: "/opengl/advanced/compute-and-tessellation/compute-shaders"
-        },
-        {
-          name: "Tessellation",
-          path: "/opengl/advanced/compute-and-tessellation/tessellation"
-        }
-      ]
-    },
-    {
-      name: "Debugging",
-      subpages: [
-        {
-          name: "KHR_debug",
-          path: "/opengl/advanced/debugging/khr-debug"
-        },
-        {
-          name: "Error Handling",
-          path: "/opengl/advanced/debugging/error-handling"
-        }
-      ]
-    },
-    {
-      name: "Performance",
-      subpages: [
-        {
-          name: "State Changes",
-          path: "/opengl/advanced/performance/state-changes"
-        },
-        {
-          name: "Batching",
-          path: "/opengl/advanced/performance/batching"
-        }
-      ]
-    }
-  ]
+    ComputeAndTessellation,
+    Debugging,
+    Performance,
+  ],
 };
 
 export default Advanced;

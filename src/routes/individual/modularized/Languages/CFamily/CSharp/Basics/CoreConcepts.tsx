@@ -6,6 +6,7 @@ const Operators = lazy(() => import('@/pages/mainTabs/Languages/CFamily/CSharp/B
 // const Arrays = lazy(() => import('@/pages/mainTabs/Languages/CFamily/CSharp/Basics/CoreConcepts/Arrays'));
 const Collections = lazy(() => import('@/pages/mainTabs/Languages/CFamily/CSharp/Basics/CoreConcepts/Collections'));
 const OOP = lazy(() => import('@/pages/mainTabs/Languages/CFamily/CSharp/Basics/CoreConcepts/OOP'));
+const CoreConceptsArraysPage = lazy(() => import('@/pages/mainTabs/Languages/CFamily/CSharp/Basics/CoreConcepts/arrays'));
 
 const CoreConcepts: RouteObject[] = [
   {
@@ -27,6 +28,10 @@ const CoreConcepts: RouteObject[] = [
   {
     path: '/languages/c-family/c-sharp/basics/core-concepts/oop',
     element: <OOP />,
+  },
+  {
+    path: '/languages/c-family/c-sharp/basics/core-concepts/arrays',
+    element: <CoreConceptsArraysPage />,
   },
 ];
 

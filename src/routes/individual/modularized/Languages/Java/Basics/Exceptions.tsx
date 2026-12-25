@@ -6,11 +6,11 @@ const TryWithResources = lazy(() => import('@/pages/mainTabs/Languages/Java/Basi
 
 const Exceptions: RouteObject[] = [
   {
-    path: '/java/basics/exceptions/exceptions-basics',
+    path: '/languages/java/basics/exceptions/exception-handling',
     element: <ExceptionsBasics />,
   },
   {
-    path: '/java/basics/exceptions/try-with-resources',
+    path: '/languages/java/basics/exceptions/try-with-resources',
     element: <TryWithResources />,
   },
 ];

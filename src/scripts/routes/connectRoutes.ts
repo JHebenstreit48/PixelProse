@@ -3,11 +3,17 @@ import path from 'node:path';
 
 import { exists, readText, writeText } from '@/scripts/shared/utils/fs';
 import { componentNameFor } from '@/scripts/shared/utils/naming';
-import { connectedFiles } from '@/scripts/shared/index/routeIndex';
+import { connectedFiles, routesRoot } from '@/scripts/shared/index/routeIndex';
 import { readRouteFile } from '@/scripts/shared/index/routeFile';
 import { relRoute } from '@/scripts/shared/index/routeChain';
 import { makeParentFinder } from '@/scripts/routes/routeParent';
 import * as combiner from '@/scripts/routes/combiner';
+
+/** True if index.tsx already imports this file, even if the file does not exist yet */
+function isInIndex(file: string): boolean {
+  const index = readText(path.join(routesRoot, 'index.tsx'));
+  return [`'`, `"`].some((quote) => index.includes(combiner.routeImport(file) + quote));
+}
 
 export type Connection = {
   file: string;
@@ -36,7 +42,10 @@ export function planConnections(routeFiles: string[]): Connection[] {
     done.add(file);
 
     const parent = parentFor(file);
-    if (!parent) throw new Error(`Add this to routes/index.tsx by hand first: ${relRoute(file)}`);
+    if (!parent) {
+      if (isInIndex(file)) return;
+      throw new Error(`Add this to routes/index.tsx by hand first: ${relRoute(file)}`);
+    }
 
     const isImported = exists(parent) && readRouteFile(parent).imports.includes(file);
 
